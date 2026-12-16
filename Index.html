@@ -1,12 +1,176 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <title> My Design Studio </title>
-        </head>
-        <body>
-            <h1>Welcome to my Design Studio</h1>
-            <><h1>Creative Graphic design Services</h1>
-            <p>We designlogos, new ideas Advertisements and Creative Graphic Design for clients</p>
-        </body>
-        </head>
-        </html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Studio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+
+            font-family: Arial, sans-serif;
+            background: #f5f8ff;
+            color: #172554;
+        }
+
+        header {
+            background: white;
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h2 {
+
+            color: #2563eb;
+        }
+
+        nav a {
+
+            text-decoration: none;
+            color: #172554;
+            margin-left: 22px;
+        }
+
+        .hero {
+
+            text-align: center;
+            padding: 100px 20px;
+            background: linear-gradient(135deg, #dbeafe, #eff6ff);
+
+        }
+
+
+
+        .hero h1 {
+
+            font-size: 42px;
+            margin-bottom: 20px;
+
+        }
+
+        .hero p {
+
+            font-size: 18px;
+            margin-bottom: 30px;
+
+        }
+
+        button {
+
+            background: #2563eb;
+            color: white;
+            border: none;
+            padding: 14px 28px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        section {
+
+            padding: 60px 10%;
+            text-align: center;
+
+        }
+
+        .services {
+
+            background: white;
+
+        }
+
+        .contact {
+
+            background: #dbeafe;
+
+        }
+
+
+
+
+
+
+
+        footer {
+
+            background: #172554;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<header>
+
+    <h2>ADVOM Creative Studio</h2>
+
+    <nav>
+
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+</header>
+
+<div class="hero" id="home">
+    <h1>We Bring Your Ideas to Life!</h1>
+    <p>Creative Graphic Design, Logos and Advertising Solutions.</p>
+    <button onclick="openForm()">Start Your Project</button>
+</div>
+
+<section id="about">
+
+    <h2>About Us</h2>
+    <p>We create innovative designs that help your business stand out.</p>
+
+</section>
+
+<section class="services" id="services">
+
+    <h2>Our Services</h2>
+    <p>Logo Design | Graphic Design | Advertisement Design</p>
+
+</section>
+
+
+
+
+<section class="contact" id="contact">
+
+    <h2>Contact Us</h2>
+    <p>Let's create something amazing together!</p>
+
+</section>
+
+<footer>
+
+    <p>© 2026 Creative Studio. All Rights Reserved.</p>
+
+</footer>
+
+<script>
+
+    function openForm() {
+
+        alert("Welcome! Client requirement form will open here.");
+    }
+
+</script>
+
+</body>
+
+</html>
